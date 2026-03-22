@@ -1,0 +1,14 @@
+{
+  "name": "canteenmanagement",
+  "version": "1.0.0",
+  "description": "A simple, user-friendly Canteen Management System built with React, Node.js, and SQLite.",
+  "main": "index.js",
+  "devDependencies": {},
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs"
+}
